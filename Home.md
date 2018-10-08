@@ -6,5 +6,5 @@ This is a forked project of the [speedtest mod](https://github.com/arevindh/Admi
 
 
 
-**Updating**
+**Updating**  
 Should be the same as [arevindh's instructions](https://github.com/arevindh/AdminLTE/wiki/Update-speedtest-mod)
